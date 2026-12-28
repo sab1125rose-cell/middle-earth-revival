@@ -1,0 +1,87 @@
+# The Middle Earth Revival — Public Release Packet, January 1, 2027
+
+**Status: STAGED, NOT PUBLISHED.** Prepared 2026-12-27 under Scott's
+rulings of 2026-12-27. Publication happens January 1, 2027, on Scott's
+go, posted by Bodhi on Scott's permission. This packet is the Tier 1
+light packet plus the release-copy web face.
+
+## A New Year's gift to everyone
+
+95 locked tiles of Third Age north-west Middle Earth (13 sea tiles
+complete the 108-tile board), the peoples of twenty cultures
+(1,041 locked records), a fenced constructed-language layer
+(480 entries), a flora atlas, a fauna registry, ninety-five travellers
+on the Way to Osgiliath, twenty silent craft-video heroes (18 clips
+verified at staging; see CRAFT-VIDEOS.md), Audio Edition 01, and an
+interactive instrument to walk it all.
+
+## Attribution (approved by Scott, 2026-12-27, R5)
+
+*The Middle Earth Revival, by Scott (SeerBlue) and the Saerian
+EverWell Production Engine. Imagery, text, lore and video CC BY-SA
+4.0; code MIT. Terrain analogue: Copernicus GLO-30 DEM © Copernicus
+programme. Unofficial, non-commercial fan work; Middle Earth and its
+place-names are J.R.R. Tolkien's; not affiliated with or endorsed by
+the Tolkien Estate or any rights holder. Recovered ground is the
+Anduin Vale heart and Mindolluin fragment only; all else is declared
+analogue or EverWell-defined invention.*
+
+## Honesty, in one paragraph
+
+Recovered ground is the Anduin Vale heart and the Mindolluin fragment
+only. Every other tile is declared real-world analogue terrain with
+declared modifications, or EverWell-defined invention (the
+invented north), and is labelled as such in every record. Culture
+records are established (canon paraphrase + pointer), interpreted
+(declared analogue), or EverWell-defined, with proportions stated.
+Constructed-language entries are EverWell inventions, unattested,
+never canon, and fenced off from attested records everywhere.
+
+## Contents of this packet
+
+- `README.md` (this file), `APPROVAL-CHECKLIST.md` (Scott's rulings),
+  `ANNOUNCEMENT.md` (approved text, links inserted at publish)
+- `TILE-SUMMARIES.md`, `CULTURE-SUMMARIES.md`, `LANGUAGE-LAYER.md`,
+  `CRAFT-VIDEOS.md`, `FAUNA-REGISTRY-SUMMARY.md`,
+  `STEP-RECORDS-SUMMARY.md`
+- `docs/` — workflow, archetypes, Way to Osgiliath, coverage index
+  (MD/CSV/JSON)
+- `flora/` — Flora of Middle Earth Atlas; `heroes/` — contact sheet
+  (95) + 8 representative heroes + hero records; `maps/` — continent
+  watercolor, coverage map, Tile Status chart (95 locked)
+- `Way-to-Osgiliath-Hero-Atlas-2026-12-25-ed6.pdf` — 99 pp, 95 travellers
+- `audio/` — Audio Edition 01 (MP3 + transcript)
+- `web-face/` — release copy of the interactive instrument (95 cores +
+  culture layer + fenced language section). The LOCAL BUILD stamp is
+  removed **in this copy only**; the master build remains stamped and
+  unpublished until Jan 1.
+- `MANIFEST.md` — SHA-256 for every file in this packet.
+
+## Tiers (approved R4)
+
+- **Tier 1 — Light packet:** this packet, measured ~49 MB at staging.
+- **Tier 2 — Full works (~6 GB):** Tier 1 + all 95 `.eworld` tile
+  packages (4.52 GB), Anduin Vale & Ered Nimrais country packages,
+  all 95 hero originals, 20 locked culture packages with atlases and
+  plates, 480-entry language lexicons, craft videos + reels.
+  Carried by GitHub Releases and Google Drive (see GITHUB-REPO-PLAN.md).
+- **Tier 3 — Source (~8–10 GB, measured at staging):** Tier 2 + raw
+  Copernicus tiles and modification ledgers, fauna registry full,
+  flora grammars and code, interactive tool source, build/verify
+  scripts (MIT).
+
+## Platforms (R2: share as much as possible on each)
+
+Muse Space (interactive web face), GitHub (docs/code + release
+assets), Google Drive (large tiers), Facebook (Scott's SeerBlue
+announcement post). Per-platform staging: `PLATFORM-STAGING.md`.
+GitHub plan: `GITHUB-REPO-PLAN.md`.
+
+## Feedback (R8 — suggestions awaiting Scott's pick)
+
+Recommended: **GitHub Issues as the primary channel** (forks,
+journeys and corrections get a durable, public, threaded home tied to
+the files they concern) **plus comments on the Facebook announcement
+post** for travellers who do not use GitHub. A public email address is
+not recommended (spam exposure, no threading). Scott rules; until he
+does, the announcement carries no feedback line.
