@@ -107,3 +107,13 @@ the files they concern) **plus comments on the Facebook announcement
 post** for travellers who do not use GitHub. A public email address is
 not recommended (spam exposure, no threading). Scott rules; until he
 does, the announcement carries no feedback line.
+
+## Supplement, 2026-12-28 (dated addition, original text above unchanged)
+
+Two completions landed after first staging: the silent craft videos
+are now **20 of 20 verified** (see CRAFT-VIDEOS.md), and the gift gains
+the **Technical Databases** — Architecture Deep and Apparel Deep,
+480 locked records and 80 plates across all twenty culture areas
+(see TECHNICAL-DATABASES.md; they ride in Tier 2). Both were staged
+privately under Scott's rulings of 2026-12-28. Publication still
+happens January 1, 2027, on Scott's go only.
