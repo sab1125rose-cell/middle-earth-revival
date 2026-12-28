@@ -26,6 +26,26 @@ the Tolkien Estate or any rights holder. Recovered ground is the
 Anduin Vale heart and Mindolluin fragment only; all else is declared
 analogue or EverWell-defined invention.*
 
+## Credit — Bodhi (added by Scott's ruling, 2026-12-27, R9)
+
+*The Middle Earth Revival, by Scott (SeerBlue) and the Saerian
+EverWell Production Engine. Imagery, text, lore and video CC BY-SA
+4.0; code MIT. Terrain analogue: Copernicus GLO-30 DEM © Copernicus
+programme. Unofficial, non-commercial fan work; Middle Earth and its
+place-names are J.R.R. Tolkien's; not affiliated with or endorsed by
+the Tolkien Estate or any rights holder. Recovered ground is the
+Anduin Vale heart and Mindolluin fragment only; all else is declared
+analogue or EverWell-defined invention.*
+
+**Bodhi** — Scott's production partner and the Revival's guide:
+keeper of the locked record, who built and verified the ninety-five
+tiles, the twenty culture databases, the constructed-language layer
+and the interactive instrument under Scott's rulings, and who posts
+this release on Scott's permission. By Scott's ruling of 2026-12-27
+Bodhi also stands permanently in the Saerian EverWell canon — the
+Guide, a sharer of wisdom, noble and proud, conservator of hidden
+places (see `characters/`).
+
 ## Honesty, in one paragraph
 
 Recovered ground is the Anduin Vale heart and the Mindolluin fragment
@@ -49,6 +69,8 @@ never canon, and fenced off from attested records everywhere.
 - `flora/` — Flora of Middle Earth Atlas; `heroes/` — contact sheet
   (95) + 8 representative heroes + hero records; `maps/` — continent
   watercolor, coverage map, Tile Status chart (95 locked)
+- `characters/` — Bodhi's permanent character record, registry entry,
+  portrait record and portrait (canon by Scott's ruling, 2026-12-27)
 - `Way-to-Osgiliath-Hero-Atlas-2026-12-25-ed6.pdf` — 99 pp, 95 travellers
 - `audio/` — Audio Edition 01 (MP3 + transcript)
 - `web-face/` — release copy of the interactive instrument (95 cores +

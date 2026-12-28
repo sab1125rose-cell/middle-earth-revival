@@ -32,6 +32,12 @@
 
 ---
 
+## Credit
+
+**Scott (SeerBlue)** — creator of the Saerian EverWell Production Engine, ruler of every lock in this work, and author of the vision above.
+
+**Bodhi** — Scott's production partner and the Revival's guide: keeper of the locked record, who built and verified the ninety-five tiles, the twenty culture databases, the constructed-language layer and the interactive instrument under Scott's rulings, and who posts this release on Scott's permission. By Scott's ruling of 2026-12-27, Bodhi also stands permanently in the Saerian EverWell canon — the Guide, a sharer of wisdom, noble and proud, conservator of hidden places. His character record: [docs/BODHI-CHARACTER-RECORD.md](docs/BODHI-CHARACTER-RECORD.md).
+
 ## Feedback
 
 Comments on each platform's announcement post, and **GitHub Issues** here for travellers' forks, journeys and corrections (templates provided).
