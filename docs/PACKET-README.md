@@ -99,14 +99,13 @@ assets), Google Drive (large tiers), Facebook (Scott's SeerBlue
 announcement post). Per-platform staging: `PLATFORM-STAGING.md`.
 GitHub plan: `GITHUB-REPO-PLAN.md`.
 
-## Feedback (R8 — suggestions awaiting Scott's pick)
+## Feedback (R8 — RULED by Scott, 2026-12-27)
 
-Recommended: **GitHub Issues as the primary channel** (forks,
-journeys and corrections get a durable, public, threaded home tied to
-the files they concern) **plus comments on the Facebook announcement
-post** for travellers who do not use GitHub. A public email address is
-not recommended (spam exposure, no threading). Scott rules; until he
-does, the announcement carries no feedback line.
+**Comments on each platform + GitHub Issues for forks and
+corrections.** GitHub Issues gives forks, journeys and corrections a
+durable, public, threaded home tied to the files they concern;
+platform comments serve travellers who do not use GitHub. No public
+email address (spam exposure, no threading).
 
 ## Supplement, 2026-12-28 (dated addition, original text above unchanged)
 
@@ -117,3 +116,5 @@ the **Technical Databases** — Architecture Deep and Apparel Deep,
 (see TECHNICAL-DATABASES.md; they ride in Tier 2). Both were staged
 privately under Scott's rulings of 2026-12-28. Publication still
 happens January 1, 2027, on Scott's go only.
+
+**Supplement 2026-12-28 (evening):** accoutrements locked as its own category (120 records), per-area Technical Atlases Edition 1 and 160 architectural design sheets built, technical databases coupled into the local interactive instrument, and the Rohan 50/30/20 herd split declared Scott-ruled. See TECHNICAL-DATABASES.md.
